@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://github.com/clashke/Clash" title="Clash下载官网客户端分享">
+  <a href="https://github.com/clashke/Clash" title="Clash 常见问题与排障手册">
   <img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/488a36a5-cddf-4881-8bf0-d7d952bda07e" />
   </a>
-  <h1>Clash下载官网客户端分享 (2026年11月更新)</h1>
+  <h1>Clash 常见问题与排障手册 (2026年11月更新)</h1>
   <p>
-    <b>Clash全平台下载官网客户端分享 | Windows / macOS / Android / iOS / Linux / OpenWRT</b>
+    <b>先 FAQ 再排查流程，附维护中客户端入口</b>
   </p>
   <p>
     <img src="https://img.shields.io/badge/Update-2026.11-brightgreen.svg" alt="Update">
@@ -17,7 +17,7 @@
 
 [代理雷达](https://github.com/guiforcores/dailileida)：每日追踪 mihomo、sing-box、Xray、V2Ray、Clash 及自研内核的代理客户端：开源项目看 GitHub Star，商店应用看美区 App Store / Google Play 评分数。
 
-本页按 **Clash下载官网客户端分享** 整理：**常见问题优先**，再落到故障排查与客户端索引；教程以 [clashke.com](https://clashke.com/) 为准。日期格式请保持 `YYYY年M月更新` 与 `Update-YYYY.MM`。
+本页按 **Clash 常见问题与排障手册** 整理：**常见问题优先**，再落到故障排查与客户端索引；教程以 [clashke.com](https://clashke.com/) 为准。日期格式请保持 `YYYY年M月更新` 与 `Update-YYYY.MM`。
 
 ---
 
