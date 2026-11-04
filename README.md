@@ -17,6 +17,8 @@
 
 [代理雷达](https://github.com/guiforcores/dailileida)：每日追踪 mihomo、sing-box、Xray、V2Ray、Clash 及自研内核的代理客户端：开源项目看 GitHub Star，商店应用看美区 App Store / Google Play 评分数。
 
+[节点雷达](https://jiedianleida.com/)：排障前先排除「节点本身不可用」——免费 Clash / V2Ray / SS / Trojan 日更测速与存活对照。
+
 本页按 **Clash 常见问题与排障手册** 整理：**常见问题优先**，再落到故障排查与客户端索引；教程以 [clashke.com](https://clashke.com/) 为准。日期格式请保持 `YYYY年M月更新` 与 `Update-YYYY.MM`。
 
 ---
