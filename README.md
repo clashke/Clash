@@ -2,12 +2,12 @@
   <a href="https://github.com/clashke/Clash" title="Clash 常见问题与排障手册">
   <img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/488a36a5-cddf-4881-8bf0-d7d952bda07e" />
   </a>
-  <h1>Clash 常见问题与排障手册 (2026年11月更新)</h1>
+  <h1>Clash 常见问题与排障手册 (2026年12月更新)</h1>
   <p>
     <b>先 FAQ 再排查流程，附维护中客户端入口</b>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Update-2026.11-brightgreen.svg" alt="Update">
+    <img src="https://img.shields.io/badge/Update-2026.12-brightgreen.svg" alt="Update">
     <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
     <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
   </p>
@@ -62,7 +62,7 @@ Android：优先 **Clash Meta for Android**、**FlClash**、**Clash Mi**。iOS�
 </details>
 
 <details>
-<summary><b>7. 标题里的「2026年11月更新」是客户端发版日吗？</b></summary>
+<summary><b>7. 标题里的「2026年12月更新」是客户端发版日吗？</b></summary>
 
 不是。那是本 README 的维护月份，和各仓库 Releases 的 tag 日期无关。客户端版本以各自 GitHub Releases 页面为准。
 </details>
